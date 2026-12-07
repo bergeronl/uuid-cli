@@ -39,6 +39,6 @@
     "@babel/core": "^8.0.0",
     "babel-jest": "^30.0.0",
     "jest": "^30.0.0",
-    "semantic-release": "26.0.1"
+    "semantic-release": "26.0.2"
   }
 }
